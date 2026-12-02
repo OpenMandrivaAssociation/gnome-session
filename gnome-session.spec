@@ -6,10 +6,10 @@
 Summary:	The gnome desktop programs for the GNOME GUI desktop environment
 Name:		gnome-session
 Version:	51.0
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Graphical desktop/GNOME
-Url:		https://www.gnome.org/softwaremap/projects/gnome-session/
+Url:		https://gitlab.gnome.org/GNOME/gnome-session
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/gnome-session/%{url_ver}/%{name}-%{version}.tar.xz
 Source1:	gnome-session-startgnome
 Source2:	gnome-session-gnomerc
